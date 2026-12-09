@@ -1,20 +1,20 @@
 {
-  "name": "asebind",
-  "package": "asebind",
-  "version": "1.0.0",
-  "title": "مكتبة asebind — مكتبة asebind للغة APL للغة APL",
-  "description": "مكتبة asebind للغة APL. كلمات عربية للغة APL تلف حزمة asebind.",
-  "entry": "asebind_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "asebind"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "asebind"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-asebind"
+ "name": "asebind",
+ "package": "asebind",
+ "version": "1.0.0",
+ "title": "مكتبة asebind للغة APL",
+ "description": "مكتبة asebind للغة APL. كلمات عربية للغة APL تلف حزمة asebind.",
+ "entry": "asebind_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "asebind"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "asebind"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-asebind"
 }
